@@ -1,0 +1,143 @@
+/* src/app/messages/messages.component.css - Add these styles */
+.ai-response {
+  animation: slideIn 0.5s ease;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  line-height: 1.6;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modal-content {
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.modal-header {
+  border-radius: 12px 12px 0 0;
+  padding: 1rem 1.5rem;
+}
+
+.modal-header .btn-close {
+  filter: brightness(0) invert(1);
+}
+
+.modal-body {
+  max-height: 600px;
+  overflow-y: auto;
+  padding: 1.5rem;
+}
+
+.modal-body .bg-light {
+  background-color: #f8f9fa !important;
+  border-left: 4px solid #dee2e6;
+}
+
+.modal-body .bg-danger.bg-light {
+  border-left-color: #dc3545;
+}
+
+.modal-body .bg-warning.bg-light {
+  border-left-color: #ffc107;
+}
+
+.modal-body .bg-info.bg-light {
+  border-left-color: #17a2b8;
+}
+
+.modal-body .bg-secondary.bg-light {
+  border-left-color: #6c757d;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #f8f9fa;
+  color: inherit;
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+  border-color: rgba(0,0,0,.125);
+}
+
+.accordion-item {
+  border: 1px solid rgba(0,0,0,.125);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.accordion-button .badge {
+  font-size: 0.8rem;
+  padding: 0.5rem 1rem;
+}
+
+.modal-xl {
+  max-width: 90%;
+}
+
+@media (min-width: 1200px) {
+  .modal-xl {
+    max-width: 1140px;
+  }
+}
+
+.btn-group .btn {
+  transition: all 0.3s ease;
+}
+
+.btn-group .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Add to messages.component.css */
+
+.dropdown-menu {
+  border: none;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  border-radius: 8px;
+  padding: 0.5rem 0;
+}
+
+.dropdown-item {
+  padding: 0.6rem 1.2rem;
+  transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #f8f9fa;
+  transform: translateX(5px);
+}
+
+.dropdown-item .badge {
+  transition: all 0.2s ease;
+}
+
+.dropdown-item:hover .badge {
+  transform: scale(1.05);
+}
+
+/* Active filter indicator */
+.badge.bg-light {
+  border: 1px solid #dee2e6;
+  font-weight: normal;
+}
+
+.badge.bg-light .btn-link {
+  text-decoration: none;
+  color: #6c757d;
+}
+
+.badge.bg-light .btn-link:hover {
+  color: #dc3545;
+}
